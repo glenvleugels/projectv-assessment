@@ -45,6 +45,8 @@ The intern gathered and processed all the data for the RFM. In BigQuery you will
 
 ### ProjectV_customerdata
 
+<div style="display: inline-block; text-align: left;">
+
 | VARIABLE | TYPE | DESCRIPTION |
 | --- | --- | --- |
 | Customer_id | int | Unique customer_id |
@@ -58,7 +60,11 @@ The intern gathered and processed all the data for the RFM. In BigQuery you will
 | Age | int | Age filled in account |
 | Current_record | 0/1 | Actual records |
 
+</div>
+
 ### ProjectV_aggTransactions
+
+<div style="display: inline-block; text-align: left;">
 
 | VARIABLE | TYPE | DESCRIPTION |
 | --- | --- | --- |
@@ -71,7 +77,11 @@ The intern gathered and processed all the data for the RFM. In BigQuery you will
 | premium_member | Y/N | Is customer a Premium Member |
 | NumberOfOrders | int | Number of Orders in last 2 years |
 
+</div>
+
 ### ProjectV_RFMscores
+
+<div style="display: inline-block; text-align: left;">
 
 | VARIABLE | TYPE | DESCRIPTION |
 | --- | --- | --- |
@@ -80,4 +90,4 @@ The intern gathered and processed all the data for the RFM. In BigQuery you will
 | F | int | F – group |
 | M | int | M – group |
 
-*C2 VodafoneZiggo Internal*
+</div>
